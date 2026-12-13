@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário</title>
+</head>
+<body>
+    
+    <h2>Exemplo de formulário simples</h2>
+
+    <form action="" method="">
+        <table>
+            <tr>
+                <th><label for="nome">Nome:</label></th>
+                <td><input type="text" name="nome" id="nome"></td>
+            </tr>
+            <tr>
+                <th><label for="email">E-mail:</label></th>
+                <td><input type="email" name="email" id="email"></td>
+            </tr>
+            <tr>
+                <th><label for="escolha">Qual curso você está cursando?</label></th>
+                <td><select name="escolha"><option>Selecione uma das opções abaixo
+                                           <option>Análise e Desenvolvimento de Sistemas
+                                           <option>Ciência da computação
+                                           <option>Desenvolvimento Mobile
+                                           <option>Engenharia de software
+                                           <option>Sistema para internet
+                </select></td>
+            </tr>
+            <tr>
+                <th><label for="cursando">Linguagem que está cursando</label></th>
+                <td><input type="radio" name="radio" id="radio">C++
+                    <input type="radio" name="radio" id="radio">PHP
+                    <input type="radio" name="radio" id="radio">Java
+                    <input type="radio" name="radio" id="radio">Python</td>
+            </tr>
+            <tr>
+                <th><label for="cursar">Linguagem que deseja aprender</label></th>
+                <td><input type="checkbox" name="checkbox" id="checkbox">C++
+                    <input type="checkbox" name="checkbox" id="checkbox">PHP
+                    <input type="checkbox" name="checkbox" id="checkbox">Java
+                    <input type="checkbox" name="checkbox" id="checkbox">Python</td>
+            </tr>
+
+            <tr>
+                <th><label for="msg">Digite sua Mensagem:</label></th>
+                <td><textarea name="msg" rows="5" cols="40">Digite sua mensagem</textarea></td>
+            </tr>
+
+        </table>
+
+    </form>
+    
+</body>
+</html>

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            margin: 0;
+        }
+
+        .container {
+            display: grid;
+        }
+
+        header {
+            grid-column-start: 1;
+            grid-column-end: 12;
+            background-color: #506e6a;
+        }
+
+        .menu {
+            grid-column-start: 6;
+            grid-column-end: 12;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .imagem_leo {
+            grid-column-start: 1;
+            grid-column-end: 3;
+        }
+
+        .principal {
+            grid-column-start: 4;
+            grid-column-end: 12;
+            padding-left: 15px;
+            padding-right: 15px;
+            text-align: justify;
+        }
+
+        footer {
+            grid-column-start: 1;
+            grid-column-end: 12;
+            background-color: #506e6a;
+            color: white;
+            text-align: center;
+        }
+
+        ul {
+            list-style-type: none;
+            color: #506e6a;
+        }
+ 
+        a, a:link {
+            text-decoration: none;
+            padding: 8px 16px;
+            border: solid #506e6a 1px;
+        }
+
+        li {
+            float: left;
+        }
+
+        a:hover {
+            background-color: #506e6a;
+            color: white;
+        }
+
+        @media only screen and (max-width: 76px) {
+            .wrapper {
+                grid-column-start: 1;
+                grid-column-end: 1;
+            }
+
+            .imagem_leo {
+                grid-column-start: 1;
+                grid-column-end: 1;
+            }
+
+            .principal {
+                grid-column-start: 1;
+                grid-column-end: 1;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="container">
+        <h1 style="color: white; text-align: center;">Biografia Leonardo da Vinci</h1>
+        <br>
+    </header>
+
+    <nav class="container menu">
+        <ul>
+            <li><a href="index.html"></a>Biografia</li>
+            <li><a href="obras.html">Obras</a></li>
+            <li><a href="curiosidades.html">Curiosidades</a></li>
+        </ul>
+    </nav>
+
+    <div class="container wrapper">
+        <aside class="imagem_leo">
+            <img src="leonarda-da-vinci.png" alt="Leonardo da Vinci">
+            <div class="infos">
+                <p><strong>Ocupação:</strong> Pintor Italiano</p>
+                <p><strong>Data do Nascimento:</strong> 15/04/1452</p>
+                <p><strong>Data da Morte:</strong> 02/05/1519 (aos 67 anos)</p>
+            </div>
+        </aside>
+        <section class="principal">
+            <h1>Leonardo da Vinci</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Incidunt, suscipit quis aliquid facere ad dolorum. Aut perferendis sequi voluptate accusamus iusto qui pariatur tempore magni alias dicta quia eos aliquam atque modi, tempora provident officiis, cum natus totam perspiciatis culpa laudantium, ad incidunt? Quam temporibus voluptates modi facilis maiores ipsa optio odit pariatur distinctio velit eaque consequuntur culpa, aperiam, quia provident. Aliquam corporis reprehenderit a aut totam omnis aspernatur sunt cum! Vel eligendi impedit ab magni? Corrupti, harum deleniti?</p>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Voluptatibus, iste id cumque optio reprehenderit molestias voluptas maxime hic commodi voluptates quasi repellendus suscipit omnis corporis. Cumque maxime, nostrum laborum beatae odit quibusdam aliquid amet iste voluptate laudantium architecto fugiat facilis totam eos provident molestiae nemo quisquam maiores assumenda sed cum temporibus ipsam incidunt fuga. Nobis nesciunt et omnis dolore minima iusto similique corporis praesentium blanditiis in consectetur ab architecto itaque quaerat doloremque ducimus, sequi unde laboriosam! Aut soluta molestiae nulla illum eos? Doloremque suscipit dignissimos reprehenderit mollitia reiciendis, molestiae eum nam necessitatibus unde quod asperiores, quisquam possimus? Odio, possimus ipsa.</p>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Reprehenderit neque blanditiis ratione ipsum, eius ea nam voluptatibus facere perspiciatis quod ad corporis labore, suscipit atque quia unde minima distinctio numquam nemo quo iure harum? Eveniet accusantium quis libero porro illum vel sed voluptate officia dolorum cum ipsum quae sunt, quod harum eos natus saepe atque voluptas nemo! Suscipit recusandae itaque fuga officia eveniet, in aliquam fugit numquam natus nostrum soluta velit id, unde deleniti odit? Sunt animi esse veritatis dolor doloribus saepe at magnam repudiandae, recusandae ratione. Ipsum a magnam, quod eligendi ratione odit architecto quaerat eaque odio deleniti eum!</p>
+        </section>
+    </div>
+    
+</body>
+</html>
